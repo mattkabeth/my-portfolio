@@ -1,363 +1,859 @@
-<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>matthew kabeth — software &amp; product development</title>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Rubik:wght@400;500&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-</head>
-<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
-  <div class="min-h-[1024px] flex flex-col bg-dark-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
-
-    <!-- Header -->
-    <header id="top" class="w-full relative z-20">
-      <div class="max-w-[1160px] mx-auto px-gutter-xl py-gutter-lg flex items-center justify-between">
-        <a href="#top" class="site-brand font-headline text-title-md text-dark-on-surface hover:opacity-80 transition-opacity duration-state-change ease-state-change" data-design-text-token="title-md">
-          &lt;matthew&nbsp;&nbsp;kabeth&gt;
-        </a>
-        <nav aria-label="Primary" class="flex items-center gap-gutter-xl">
-          <a href="#work" class="hidden sm:inline-block font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">work</a>
-          <a href="#skills" class="hidden sm:inline-block font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">skills and services</a>
-          <div class="social-links-menu hidden sm:inline-block">
-            <button class="social-links-toggle font-body text-body-md" type="button" aria-expanded="false" aria-controls="desktop-social-links" onclick="toggleSocialLinks(this)">links<span class="material-symbols-outlined social-links-chevron" aria-hidden="true">expand_more</span></button>
-            <div class="social-links-panel" id="desktop-social-links">
-              <a href="https://github.com/mattkabeth" target="_blank" rel="noopener noreferrer">github</a>
-              <a href="https://www.linkedin.com/in/matt-kabeth-b7bb47438" target="_blank" rel="noopener noreferrer">linkedin</a>
-            </div>
-          </div>
-          <!-- COMPONENT: button-primary -->
-          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;inquiry-modal&#39;).classList.remove(&#39;hidden&#39;)" class="desktop-contact inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg whitespace-nowrap transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
-            <span data-design-text-token="label-lg">contact</span>
-          </button>
-          <button class="mobile-menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="mobile-nav" aria-expanded="false" onclick="toggleMobileNav(this)">
-            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
-          </button>
-        </nav>
-      </div>
-      <nav id="mobile-nav" aria-label="Mobile navigation" class="mobile-nav hidden">
-        <div class="flex flex-col gap-gutter-md">
-          <a class="font-body text-body-lg" href="#work" onclick="closeMobileNav()">work</a>
-          <a class="font-body text-body-lg" href="#skills" onclick="closeMobileNav()">skills and services</a>
-          <div class="social-links-menu mobile-social-links">
-            <button class="social-links-toggle font-body text-body-lg" type="button" aria-expanded="false" aria-controls="mobile-social-links" onclick="toggleSocialLinks(this)">links<span class="material-symbols-outlined social-links-chevron" aria-hidden="true">expand_more</span></button>
-            <div class="social-links-panel" id="mobile-social-links">
-              <a href="https://github.com/mattkabeth" target="_blank" rel="noopener noreferrer" onclick="closeMobileNav()">github</a>
-              <a href="https://www.linkedin.com/in/matt-kabeth-b7bb47438" target="_blank" rel="noopener noreferrer" onclick="closeMobileNav()">linkedin</a>
-            </div>
-          </div>
-          <button class="mobile-nav-contact font-body text-body-lg" type="button" onclick="closeMobileNav(); document.getElementById(&#39;inquiry-modal&#39;).classList.remove(&#39;hidden&#39;)">contact</button>
-        </div>
-      </nav>
-    </header>
-
-    <main class="flex-1">
-      <!-- Hero Section -->
-      <section class="relative overflow-hidden">
-        <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
-          <img src="./assets/dbble-atmosphere.svg" alt="" class="hero-atmosphere">
-          <div class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/90 to-dark-surface/20"></div>
-          <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-dark-surface to-transparent"></div>
-        </div>
-
-        <div class="relative z-10 max-w-[1160px] mx-auto px-gutter-xl pt-section pb-section">
-          <div class="max-w-xl min-w-0 flex flex-col items-start gap-gutter-lg">
-            <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
-              software &amp; product development
-            </p>
-            <!-- COMPONENT: typography-display -->
-            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance min-w-0">software that moves businesses forward.</h1>
-            <!-- COMPONENT: typography-body -->
-            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty max-w-md">saas platforms, web applications, and custom software for businesses and ambitious founders.</p>
-
-            <div class="hero-ctas pt-gutter-sm flex items-center gap-gutter-md">
-              <!-- COMPONENT: button-with-icon -->
-              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="document.getElementById(&#39;inquiry-modal&#39;).classList.remove(&#39;hidden&#39;)" class="hero-cta hero-cta-primary">
-                <span data-design-text-token="label-lg">contact</span>
-                <span class="material-symbols-outlined hero-cta-arrow" aria-hidden="true">arrow_forward</span>
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>matthew kabeth — software &amp; product development</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Rubik:wght@400;500&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary"
+  >
+    <div
+      class="min-h-[1024px] flex flex-col bg-dark-surface"
+      data-stitch-vh="min-h-[1024px]===min-h-screen"
+    >
+      <!-- Header -->
+      <header id="top" class="w-full relative z-20">
+        <div
+          class="max-w-[1160px] mx-auto px-gutter-xl py-gutter-lg flex items-center justify-between"
+        >
+          <a
+            href="#top"
+            class="site-brand font-headline text-title-md text-dark-on-surface hover:opacity-80 transition-opacity duration-state-change ease-state-change"
+            data-design-text-token="title-md"
+          >
+            &lt;matthew&nbsp;&nbsp;kabeth&gt;
+          </a>
+          <nav aria-label="Primary" class="flex items-center gap-gutter-xl">
+            <a
+              href="#work"
+              class="hidden sm:inline-block font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+              data-design-text-token="body-md"
+              >work</a
+            >
+            <a
+              href="#skills"
+              class="hidden sm:inline-block font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+              data-design-text-token="body-md"
+              >skills and services</a
+            >
+            <div class="social-links-menu hidden sm:inline-block">
+              <button
+                class="social-links-toggle font-body text-body-md"
+                type="button"
+                aria-expanded="false"
+                aria-controls="desktop-social-links"
+                onclick="toggleSocialLinks(this)"
+              >
+                links<span
+                  class="material-symbols-outlined social-links-chevron"
+                  aria-hidden="true"
+                  >expand_more</span
+                >
               </button>
-
-              <span class="font-body text-label-sm text-dark-on-surface-variant">or</span>
-
-              <a href="#work" class="hero-cta hero-cta-secondary" data-design-text-token="label-lg">
-                <span>view work</span>
-                <span class="material-symbols-outlined hero-cta-arrow" aria-hidden="true">arrow_forward</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 01 Featured Work -->
-      <section id="work" class="max-w-[1160px] mx-auto px-gutter-xl py-section">
-        <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
-          <!-- COMPONENT: typography-label -->
-          <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-body text-label-sm text-dark-on-surface-variant tabular-nums">01</span>
-          <h2 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">
-            featured work
-          </h2>
-        </div>
-
-        <div class="flex flex-col gap-section">
-          <!-- Featured Project 1: dbble -->
-          <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl">
-            <div class="md:col-span-5 flex flex-col items-start gap-gutter-md">
-              <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">
-                dbble
-              </h3>
-              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-sm" data-design-text-token="body-md">
-                a collaboration marketplace connecting talent and businesses through real projects.
-              </p>
-              <!-- COMPONENT: button-tertiary-link -->
-              <button data-component-id="button-tertiary-link" data-component-type="button" data-component-variant="tertiary" type="button" onclick="openCaseStudy(&#39;dbble — case study&#39;, &#39;architected and shipped the full-stack collaboration marketplace—matching verified product talent with businesses, complete with milestone tracking, project workspaces, and real-time messaging.&#39;)" class="inline-flex items-center gap-gutter-sm py-gutter-sm text-dark-on-surface font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary">
-                <span data-design-text-token="label-lg">view project</span>
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">north_east</span>
-              </button>
-            </div>
-
-            <div class="md:col-span-7">
-              <!-- COMPONENT: card-elevated -->
-              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="project-card w-full rounded-lg bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
-                <div class="aspect-[16/10] bg-dark-surface-container-low overflow-hidden">
-                  <img src="./assets/dbble-mockup.svg" alt="dbble product showcase on desktop and mobile" class="project-image w-full h-full object-cover">
-                </div>
-              </article>
-            </div>
-          </div>
-
-          <!-- Featured Project 2: treact (clone) -->
-          <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl">
-            <div class="md:col-span-5 md:order-2 flex flex-col items-start gap-gutter-md">
-              <div class="flex items-baseline gap-gutter-md">
-                <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">
-                  treact
-                </h3>
-                <span class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">
-                  clone
-                </span>
+              <div class="social-links-panel" id="desktop-social-links">
+                <a
+                  href="https://github.com/mattkabeth"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >github</a
+                >
+                <a
+                  href="https://www.linkedin.com/in/matt-kabeth-b7bb47438"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >linkedin</a
+                >
               </div>
-              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-sm" data-design-text-token="body-md">
-                a faithful front-end clone of the treact template showcase, built with modular responsive components.
-              </p>
-              <!-- COMPONENT: button-tertiary-link -->
-              <button data-component-id="button-tertiary-link" data-component-type="button" data-component-variant="tertiary" type="button" onclick="openCaseStudy(&#39;treact (clone) — case study&#39;, &#39;rebuilt the treact landing page and template showcase from scratch with responsive desktop and mobile layouts, modular ui sections, and clean component architecture.&#39;)" class="inline-flex items-center gap-gutter-sm py-gutter-sm text-dark-on-surface font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary">
-                <span data-design-text-token="label-lg">view project</span>
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">north_east</span>
+            </div>
+            <!-- COMPONENT: button-primary -->
+            <button
+              data-component-id="button-primary"
+              data-component-type="button"
+              data-component-variant="primary"
+              type="button"
+              onclick="document.getElementById(&#39;inquiry-modal&#39;).classList.remove(&#39;hidden&#39;)"
+              class="desktop-contact inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg whitespace-nowrap transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary"
+            >
+              <span data-design-text-token="label-lg">contact</span>
+            </button>
+            <button
+              class="mobile-menu-toggle"
+              type="button"
+              aria-label="Toggle navigation"
+              aria-controls="mobile-nav"
+              aria-expanded="false"
+              onclick="toggleMobileNav(this)"
+            >
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >menu</span
+              >
+            </button>
+          </nav>
+        </div>
+        <nav
+          id="mobile-nav"
+          aria-label="Mobile navigation"
+          class="mobile-nav hidden"
+        >
+          <div class="flex flex-col gap-gutter-md">
+            <a
+              class="font-body text-body-lg"
+              href="#work"
+              onclick="closeMobileNav()"
+              >work</a
+            >
+            <a
+              class="font-body text-body-lg"
+              href="#skills"
+              onclick="closeMobileNav()"
+              >skills and services</a
+            >
+            <div class="social-links-menu mobile-social-links">
+              <button
+                class="social-links-toggle font-body text-body-lg"
+                type="button"
+                aria-expanded="false"
+                aria-controls="mobile-social-links"
+                onclick="toggleSocialLinks(this)"
+              >
+                links<span
+                  class="material-symbols-outlined social-links-chevron"
+                  aria-hidden="true"
+                  >expand_more</span
+                >
               </button>
+              <div class="social-links-panel" id="mobile-social-links">
+                <a
+                  href="https://github.com/mattkabeth"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onclick="closeMobileNav()"
+                  >github</a
+                >
+                <a
+                  href="https://www.linkedin.com/in/matt-kabeth-b7bb47438"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onclick="closeMobileNav()"
+                  >linkedin</a
+                >
+              </div>
             </div>
+            <button
+              class="mobile-nav-contact font-body text-body-lg"
+              type="button"
+              onclick="closeMobileNav(); document.getElementById(&#39;inquiry-modal&#39;).classList.remove(&#39;hidden&#39;)"
+            >
+              contact
+            </button>
+          </div>
+        </nav>
+      </header>
 
-            <div class="md:col-span-7 md:order-1">
-              <!-- COMPONENT: card-elevated -->
-              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="project-card w-full rounded-lg bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
-                <div class="aspect-[16/10] bg-dark-surface-container-low overflow-hidden">
-                  <img src="./assets/treact-mockup.svg" alt="treact clone showcase on desktop and mobile" class="project-image w-full h-full object-cover">
-                </div>
-              </article>
-            </div>
+      <main class="flex-1">
+        <!-- Hero Section -->
+        <section class="relative overflow-hidden">
+          <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+            <img
+              src="./assets/dbble-atmosphere.svg"
+              alt=""
+              class="hero-atmosphere"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-dark-surface via-dark-surface/90 to-dark-surface/20"
+            ></div>
+            <div
+              class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-dark-surface to-transparent"
+            ></div>
           </div>
 
-          <!-- Featured Project 3: library -->
-          <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl">
-            <div class="md:col-span-5 flex flex-col items-start gap-gutter-md">
-              <h3 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">
-                library
-              </h3>
-              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-sm" data-design-text-token="body-md">
-                an online library experience to help readers discover their next book.
+          <div
+            class="relative z-10 max-w-[1160px] mx-auto px-gutter-xl pt-section pb-section"
+          >
+            <div
+              class="max-w-xl min-w-0 flex flex-col items-start gap-gutter-lg"
+            >
+              <p
+                class="font-body text-body-md text-dark-on-surface-variant"
+                data-design-text-token="body-md"
+              >
+                software &amp; product development
               </p>
-              <!-- COMPONENT: button-tertiary-link -->
-              <button data-component-id="button-tertiary-link" data-component-type="button" data-component-variant="tertiary" type="button" onclick="openCaseStudy(&#39;library — case study&#39;, &#39;a responsive online library experience for discovering books, presented across laptop and phone.&#39;)" class="inline-flex items-center gap-gutter-sm py-gutter-sm text-dark-on-surface font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary">
-                <span data-design-text-token="label-lg">view project</span>
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">north_east</span>
-              </button>
-            </div>
+              <!-- COMPONENT: typography-display -->
+              <h1
+                data-component-id="typography-display"
+                data-component-type="typography"
+                data-component-variant="display"
+                data-design-text-token="display-lg"
+                class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance min-w-0"
+              >
+                software that moves businesses forward.
+              </h1>
+              <!-- COMPONENT: typography-body -->
+              <p
+                data-component-id="typography-body"
+                data-component-type="typography"
+                data-component-variant="body"
+                data-design-text-token="body-lg"
+                class="font-body text-body-lg text-dark-on-surface-variant text-pretty max-w-md"
+              >
+                saas platforms, web applications, and custom software for
+                businesses and ambitious founders.
+              </p>
 
-            <div class="md:col-span-7">
-              <!-- COMPONENT: card-elevated -->
-              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="project-card w-full rounded-lg bg-dark-surface-container border border-dark-outline-variant overflow-hidden">
-                <div class="aspect-[16/10] bg-dark-surface-container-low overflow-hidden">
-                  <img src="./assets/library-laptop-phone.svg" alt="online library platform displayed on a laptop and phone" class="project-image w-full h-full object-cover">
-                </div>
-              </article>
+              <div
+                class="hero-ctas pt-gutter-sm flex items-center gap-gutter-md"
+              >
+                <!-- COMPONENT: button-with-icon -->
+                <button
+                  data-component-id="button-with-icon"
+                  data-component-type="button"
+                  data-component-variant="with-icon"
+                  type="button"
+                  onclick="document.getElementById(&#39;inquiry-modal&#39;).classList.remove(&#39;hidden&#39;)"
+                  class="hero-cta hero-cta-primary"
+                >
+                  <span data-design-text-token="label-lg">contact</span>
+                  <span
+                    class="material-symbols-outlined hero-cta-arrow"
+                    aria-hidden="true"
+                    >arrow_forward</span
+                  >
+                </button>
+
+                <span
+                  class="font-body text-label-sm text-dark-on-surface-variant"
+                  >or</span
+                >
+
+                <a
+                  href="#work"
+                  class="hero-cta hero-cta-secondary"
+                  data-design-text-token="label-lg"
+                >
+                  <span>view work</span>
+                  <span
+                    class="material-symbols-outlined hero-cta-arrow"
+                    aria-hidden="true"
+                    >arrow_forward</span
+                  >
+                </a>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- 02 Core Capabilities -->
-      <section id="skills" class="max-w-[1160px] mx-auto px-gutter-xl py-section">
-        <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
-          <span class="font-body text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">02</span>
-          <h2 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">core capabilities</h2>
-        </div>
+        <!-- 01 Featured Work -->
+        <section
+          id="work"
+          class="max-w-[1160px] mx-auto px-gutter-xl py-section"
+        >
+          <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+            <!-- COMPONENT: typography-label -->
+            <span
+              data-component-id="typography-label"
+              data-component-type="typography"
+              data-component-variant="label"
+              data-design-text-token="label-sm"
+              class="font-body text-label-sm text-dark-on-surface-variant tabular-nums"
+              >01</span
+            >
+            <h2
+              class="font-headline text-headline-lg text-dark-on-surface"
+              data-design-text-token="headline-lg"
+            >
+              featured work
+            </h2>
+          </div>
 
-        <ul class="skills-grid">
-          <li>frontend development</li>
-          <li>react applications</li>
-          <li>responsive design</li>
-          <li>backend integration</li>
-          <li>database architecture</li>
-          <li>saas development</li>
-          <li>ui implementation</li>
-          <li>product development</li>
-        </ul>
-      </section>
+          <div class="flex flex-col gap-section">
+            <!-- Featured Project 1: dbble -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl"
+            >
+              <div
+                class="md:col-span-5 flex flex-col items-start gap-gutter-md"
+              >
+                <h3
+                  class="font-headline text-headline-md text-dark-on-surface"
+                  data-design-text-token="headline-md"
+                >
+                  dbble
+                </h3>
+                <p
+                  class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-sm"
+                  data-design-text-token="body-md"
+                >
+                  a collaboration marketplace connecting talent and businesses
+                  through real projects.
+                  <a href="https://mattkabeth.github.io/DBL/"></a>
+                </p>
+                <!-- COMPONENT: link-tertiary -->
+                <a
+                  data-component-id="link-tertiary"
+                  data-component-type="link"
+                  data-component-variant="tertiary"
+                  href="https://mattkabeth.github.io/DBL/"
+                  aria-label="view dbble project"
+                  class="inline-flex items-center gap-gutter-sm py-gutter-sm text-dark-on-surface font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary"
+                >
+                  <span data-design-text-token="label-lg">view project</span>
+                  <span
+                    class="material-symbols-outlined text-body-md"
+                    aria-hidden="true"
+                    >north_east</span
+                  >
+                </a>
+              </div>
 
-      <!-- 03 Services -->
-      <section id="services" class="max-w-[1160px] mx-auto px-gutter-xl py-section">
-        <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
-          <span class="font-body text-label-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="label-sm">03</span>
-          <h2 class="font-headline text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">
-            services
-          </h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
-          <!-- COMPONENT: card-action -->
-          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col gap-gutter-sm py-gutter-md">
-            <span class="material-symbols-outlined text-headline-md text-dark-on-surface" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">code</span>
-            <header>
-              <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">product development</h3>
-            </header>
-            <div>
-              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">from concept to a scalable product.</p>
+              <div class="md:col-span-7">
+                <!-- COMPONENT: card-elevated -->
+                <article
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="project-card w-full rounded-lg bg-dark-surface-container border border-dark-outline-variant overflow-hidden"
+                >
+                  <div
+                    class="aspect-[16/10] bg-dark-surface-container-low overflow-hidden"
+                  >
+                    <img
+                      src="./assets/dbble-mockup.svg"
+                      alt="dbble product showcase on desktop and mobile"
+                      class="project-image w-full h-full object-cover"
+                    />
+                  </div>
+                </article>
+              </div>
             </div>
-            <footer></footer>
-          </article>
 
-          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col gap-gutter-sm py-gutter-md">
-            <span class="material-symbols-outlined text-headline-md text-dark-on-surface" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">layers</span>
-            <header>
-              <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">web applications</h3>
-            </header>
-            <div>
-              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">modern, performant, and built to grow.</p>
-            </div>
-            <footer></footer>
-          </article>
+            <!-- Featured Project 2: treact (clone) -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl"
+            >
+              <div
+                class="md:col-span-5 md:order-2 flex flex-col items-start gap-gutter-md"
+              >
+                <div class="flex items-baseline gap-gutter-md">
+                  <h3
+                    class="font-headline text-headline-md text-dark-on-surface"
+                    data-design-text-token="headline-md"
+                  >
+                    treact
+                  </h3>
+                  <span
+                    class="font-body text-label-sm text-dark-on-surface-variant"
+                    data-design-text-token="label-sm"
+                  >
+                    clone
+                  </span>
+                </div>
+                <p
+                  class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-sm"
+                  data-design-text-token="body-md"
+                >
+                  a faithful front-end clone of the treact template showcase,
+                  built with modular responsive components.
+                  <a href="https://mattkabeth.github.io/treact-clone/"></a>
+                </p>
+                <!-- COMPONENT: link-tertiary -->
+                <a
+                  data-component-id="link-tertiary"
+                  data-component-type="link"
+                  data-component-variant="tertiary"
+                  href="https://mattkabeth.github.io/treact-clone/"
+                  aria-label="view treact project"
+                  class="inline-flex items-center gap-gutter-sm py-gutter-sm text-dark-on-surface font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary"
+                >
+                  <span data-design-text-token="label-lg">view project</span>
+                  <span
+                    class="material-symbols-outlined text-body-md"
+                    aria-hidden="true"
+                    >north_east</span
+                  >
+                </a>
+              </div>
 
-          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col gap-gutter-sm py-gutter-md">
-            <span class="material-symbols-outlined text-headline-md text-dark-on-surface" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">grid_view</span>
-            <header>
-              <h3 class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">saas platforms</h3>
-            </header>
-            <div>
-              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">end-to-end development for software businesses.</p>
+              <div class="md:col-span-7 md:order-1">
+                <!-- COMPONENT: card-elevated -->
+                <article
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="project-card w-full rounded-lg bg-dark-surface-container border border-dark-outline-variant overflow-hidden"
+                >
+                  <div
+                    class="aspect-[16/10] bg-dark-surface-container-low overflow-hidden"
+                  >
+                    <img
+                      src="./assets/treact-mockup.svg"
+                      alt="treact clone showcase on desktop and mobile"
+                      class="project-image w-full h-full object-cover"
+                    />
+                  </div>
+                </article>
+              </div>
             </div>
-            <footer></footer>
-          </article>
+
+            <!-- Featured Project 3: library -->
+            <div
+              class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-xl"
+            >
+              <div
+                class="md:col-span-5 flex flex-col items-start gap-gutter-md"
+              >
+                <h3
+                  class="font-headline text-headline-md text-dark-on-surface"
+                  data-design-text-token="headline-md"
+                >
+                  library
+                </h3>
+                <p
+                  class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-sm"
+                  data-design-text-token="body-md"
+                >
+                  an online library experience to help readers discover their
+                  next book.
+                  <a href="https://mattkabeth.github.io/e-commerce/"></a>
+                </p>
+                <!-- COMPONENT: link-tertiary -->
+                <a
+                  data-component-id="link-tertiary"
+                  data-component-type="link"
+                  data-component-variant="tertiary"
+                  href="https://mattkabeth.github.io/e-commerce/"
+                  aria-label="view library project"
+                  class="inline-flex items-center gap-gutter-sm py-gutter-sm text-dark-on-surface font-label text-label-lg transition-opacity duration-state-change ease-state-change hover:opacity-75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary"
+                >
+                  <span data-design-text-token="label-lg">view project</span>
+                  <span
+                    class="material-symbols-outlined text-body-md"
+                    aria-hidden="true"
+                    >north_east</span
+                  >
+                </a>
+              </div>
+
+              <div class="md:col-span-7">
+                <!-- COMPONENT: card-elevated -->
+                <article
+                  data-component-id="card-elevated"
+                  data-component-type="card"
+                  data-component-variant="elevated"
+                  class="project-card w-full rounded-lg bg-dark-surface-container border border-dark-outline-variant overflow-hidden"
+                >
+                  <div
+                    class="aspect-[16/10] bg-dark-surface-container-low overflow-hidden"
+                  >
+                    <img
+                      src="./assets/library-laptop-phone.svg"
+                      alt="online library platform displayed on a laptop and phone"
+                      class="project-image w-full h-full object-cover"
+                    />
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02 Core Capabilities -->
+        <section
+          id="skills"
+          class="max-w-[1160px] mx-auto px-gutter-xl py-section"
+        >
+          <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+            <span
+              class="font-body text-label-sm text-dark-on-surface-variant tabular-nums"
+              data-design-text-token="label-sm"
+              >02</span
+            >
+            <h2
+              class="font-headline text-headline-lg text-dark-on-surface"
+              data-design-text-token="headline-lg"
+            >
+              core capabilities
+            </h2>
+          </div>
+
+          <ul class="skills-grid">
+            <li>frontend development</li>
+            <li>react applications</li>
+            <li>responsive design</li>
+            <li>backend integration</li>
+            <li>database architecture</li>
+            <li>saas development</li>
+            <li>ui implementation</li>
+            <li>product development</li>
+          </ul>
+        </section>
+
+        <!-- 03 Services -->
+        <section
+          id="services"
+          class="max-w-[1160px] mx-auto px-gutter-xl py-section"
+        >
+          <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+            <span
+              class="font-body text-label-sm text-dark-on-surface-variant tabular-nums"
+              data-design-text-token="label-sm"
+              >03</span
+            >
+            <h2
+              class="font-headline text-headline-lg text-dark-on-surface"
+              data-design-text-token="headline-lg"
+            >
+              services
+            </h2>
+          </div>
+
+          <div
+            class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch"
+          >
+            <!-- COMPONENT: card-action -->
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="h-full flex flex-col gap-gutter-sm py-gutter-md"
+            >
+              <span
+                class="material-symbols-outlined text-headline-md text-dark-on-surface"
+                style="font-variation-settings: &#39;wght&#39; 300;"
+                aria-hidden="true"
+                >code</span
+              >
+              <header>
+                <h3
+                  class="font-headline text-title-md text-dark-on-surface"
+                  data-design-text-token="title-md"
+                >
+                  product development
+                </h3>
+              </header>
+              <div>
+                <p
+                  class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+                  data-design-text-token="body-md"
+                >
+                  from concept to a scalable product.
+                </p>
+              </div>
+              <footer></footer>
+            </article>
+
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="h-full flex flex-col gap-gutter-sm py-gutter-md"
+            >
+              <span
+                class="material-symbols-outlined text-headline-md text-dark-on-surface"
+                style="font-variation-settings: &#39;wght&#39; 300;"
+                aria-hidden="true"
+                >layers</span
+              >
+              <header>
+                <h3
+                  class="font-headline text-title-md text-dark-on-surface"
+                  data-design-text-token="title-md"
+                >
+                  web applications
+                </h3>
+              </header>
+              <div>
+                <p
+                  class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+                  data-design-text-token="body-md"
+                >
+                  modern, performant, and built to grow.
+                </p>
+              </div>
+              <footer></footer>
+            </article>
+
+            <article
+              data-component-id="card-action"
+              data-component-type="card"
+              data-component-variant="action"
+              class="h-full flex flex-col gap-gutter-sm py-gutter-md"
+            >
+              <span
+                class="material-symbols-outlined text-headline-md text-dark-on-surface"
+                style="font-variation-settings: &#39;wght&#39; 300;"
+                aria-hidden="true"
+                >grid_view</span
+              >
+              <header>
+                <h3
+                  class="font-headline text-title-md text-dark-on-surface"
+                  data-design-text-token="title-md"
+                >
+                  saas platforms
+                </h3>
+              </header>
+              <div>
+                <p
+                  class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+                  data-design-text-token="body-md"
+                >
+                  end-to-end development for software businesses.
+                </p>
+              </div>
+              <footer></footer>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer id="about" class="border-t border-dark-outline-variant">
+        <div
+          class="footer-content max-w-[1160px] mx-auto px-gutter-xl py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md"
+        >
+          <p
+            class="font-body text-body-md text-dark-on-surface-variant"
+            data-design-text-token="body-md"
+          >
+            <a class="footer-brand" href="#top">&lt;/matthew kabeth&gt;</a> —
+            independent software &amp; product developer
+          </p>
+          <div class="footer-links flex items-center gap-gutter-lg">
+            <a
+              href="mailto:mattkabeth@gmail.com"
+              class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+              data-design-text-token="body-md"
+              >mattkabeth@gmail.com</a
+            >
+            <a
+              href="https://github.com/mattkabeth"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+              data-design-text-token="body-md"
+              >github</a
+            >
+            <a
+              href="https://www.linkedin.com/in/matt-kabeth-b7bb47438"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change"
+              data-design-text-token="body-md"
+              >linkedin</a
+            >
+          </div>
         </div>
-      </section>
+      </footer>
 
-    </main>
-
-    <!-- Footer -->
-    <footer id="about" class="border-t border-dark-outline-variant">
-      <div class="footer-content max-w-[1160px] mx-auto px-gutter-xl py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
-        <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">
-          <a class="footer-brand" href="#top">&lt;/matthew kabeth&gt;</a> — independent software &amp; product developer
-        </p>
-        <div class="footer-links flex items-center gap-gutter-lg">
-          <a href="mailto:mattkabeth@gmail.com" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">mattkabeth@gmail.com</a>
-          <a href="https://github.com/mattkabeth" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">github</a>
-          <a href="https://www.linkedin.com/in/matt-kabeth-b7bb47438" target="_blank" rel="noopener noreferrer" class="font-body text-body-md text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="body-md">linkedin</a>
+      <!-- Inquiry Modal -->
+      <div
+        id="inquiry-modal"
+        class="hidden fixed inset-0 z-50 bg-dark-scrim/70 flex items-center justify-center p-gutter-lg"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="inquiry-title"
+      >
+        <div
+          class="w-full max-w-md rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-lg"
+        >
+          <div class="flex items-center justify-between">
+            <h2
+              id="inquiry-title"
+              class="font-headline text-headline-md text-dark-on-surface"
+              data-design-text-token="headline-md"
+            >
+              contact
+            </h2>
+            <button
+              type="button"
+              aria-label="Close dialog"
+              onclick="document.getElementById(&#39;inquiry-modal&#39;).classList.add(&#39;hidden&#39;)"
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:opacity-80"
+            >
+              <span
+                class="material-symbols-outlined text-body-lg"
+                aria-hidden="true"
+                >close</span
+              >
+            </button>
+          </div>
+          <form
+            onsubmit="sendInquiry(event)"
+            class="flex flex-col gap-gutter-md"
+          >
+            <label class="flex flex-col gap-gutter-xs">
+              <span
+                class="font-label text-label-lg text-dark-on-surface-variant"
+                data-design-text-token="label-lg"
+                >name</span
+              >
+              <input
+                name="name"
+                type="text"
+                required
+                placeholder="your name"
+                class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-0"
+              />
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span
+                class="font-label text-label-lg text-dark-on-surface-variant"
+                data-design-text-token="label-lg"
+                >email</span
+              >
+              <input
+                name="email"
+                type="email"
+                required
+                placeholder="you@company.com"
+                class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-0"
+              />
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span
+                class="font-label text-label-lg text-dark-on-surface-variant"
+                data-design-text-token="label-lg"
+                >project brief</span
+              >
+              <textarea
+                name="brief"
+                rows="3"
+                required
+                placeholder="what are we building?"
+                class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-0"
+              ></textarea>
+            </label>
+            <p
+              id="contact-note"
+              class="font-body text-body-md text-dark-on-surface-variant"
+            >
+              Submitting opens your email app with the message ready to send.
+            </p>
+            <button
+              type="submit"
+              class="mt-gutter-sm inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-90"
+            >
+              <span data-design-text-token="label-lg">send message</span>
+            </button>
+          </form>
         </div>
       </div>
-    </footer>
 
-    <!-- Inquiry Modal -->
-    <div id="inquiry-modal" class="hidden fixed inset-0 z-50 bg-dark-scrim/70 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="inquiry-title">
-      <div class="w-full max-w-md rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
-        <div class="flex items-center justify-between">
-          <h2 id="inquiry-title" class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">contact</h2>
-          <button type="button" aria-label="Close dialog" onclick="document.getElementById(&#39;inquiry-modal&#39;).classList.add(&#39;hidden&#39;)" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:opacity-80">
-            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">close</span>
-          </button>
+      <!-- Case Study Modal -->
+      <div
+        id="case-study-modal"
+        class="hidden fixed inset-0 z-50 bg-dark-scrim/70 flex items-center justify-center p-gutter-lg"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="case-title"
+      >
+        <div
+          class="w-full max-w-lg rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md"
+        >
+          <div class="flex items-center justify-between">
+            <h2
+              id="case-title"
+              class="font-headline text-headline-md text-dark-on-surface"
+              data-design-text-token="headline-md"
+            >
+              dbble — case study
+            </h2>
+            <button
+              type="button"
+              aria-label="Close case study"
+              onclick="document.getElementById(&#39;case-study-modal&#39;).classList.add(&#39;hidden&#39;)"
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:opacity-80"
+            >
+              <span
+                class="material-symbols-outlined text-body-lg"
+                aria-hidden="true"
+                >close</span
+              >
+            </button>
+          </div>
+          <p
+            id="case-desc"
+            class="font-body text-body-md text-dark-on-surface-variant text-pretty"
+            data-design-text-token="body-md"
+          >
+            architected and shipped the full-stack collaboration
+            marketplace—matching verified product talent with businesses,
+            complete with milestone tracking, project workspaces, and real-time
+            messaging.
+          </p>
+          <div class="pt-gutter-sm flex justify-end">
+            <button
+              type="button"
+              onclick="document.getElementById(&#39;case-study-modal&#39;).classList.add(&#39;hidden&#39;)"
+              class="px-gutter-lg py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-90"
+            >
+              <span data-design-text-token="label-lg">close</span>
+            </button>
+          </div>
         </div>
-        <form onsubmit="sendInquiry(event)" class="flex flex-col gap-gutter-md">
-          <label class="flex flex-col gap-gutter-xs">
-            <span class="font-label text-label-lg text-dark-on-surface-variant" data-design-text-token="label-lg">name</span>
-            <input name="name" type="text" required placeholder="your name" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-0">
-          </label>
-          <label class="flex flex-col gap-gutter-xs">
-            <span class="font-label text-label-lg text-dark-on-surface-variant" data-design-text-token="label-lg">email</span>
-            <input name="email" type="email" required placeholder="you@company.com" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-0">
-          </label>
-          <label class="flex flex-col gap-gutter-xs">
-            <span class="font-label text-label-lg text-dark-on-surface-variant" data-design-text-token="label-lg">project brief</span>
-            <textarea name="brief" rows="3" required placeholder="what are we building?" class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant focus:border-dark-primary focus:ring-0"></textarea>
-          </label>
-          <p id="contact-note" class="font-body text-body-md text-dark-on-surface-variant">Submitting opens your email app with the message ready to send.</p>
-          <button type="submit" class="mt-gutter-sm inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-90">
-            <span data-design-text-token="label-lg">send message</span>
-          </button>
-        </form>
       </div>
     </div>
+    <script>
+      function sendInquiry(event) {
+        event.preventDefault();
 
-    <!-- Case Study Modal -->
-    <div id="case-study-modal" class="hidden fixed inset-0 z-50 bg-dark-scrim/70 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="case-title">
-      <div class="w-full max-w-lg rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
-        <div class="flex items-center justify-between">
-          <h2 id="case-title" class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">dbble — case study</h2>
-          <button type="button" aria-label="Close case study" onclick="document.getElementById(&#39;case-study-modal&#39;).classList.add(&#39;hidden&#39;)" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:opacity-80">
-            <span class="material-symbols-outlined text-body-lg" aria-hidden="true">close</span>
-          </button>
-        </div>
-        <p id="case-desc" class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
-          architected and shipped the full-stack collaboration marketplace—matching verified product talent with businesses, complete with milestone tracking, project workspaces, and real-time messaging.
-        </p>
-        <div class="pt-gutter-sm flex justify-end">
-          <button type="button" onclick="document.getElementById(&#39;case-study-modal&#39;).classList.add(&#39;hidden&#39;)" class="px-gutter-lg py-gutter-sm rounded-md bg-dark-primary text-dark-on-primary font-label text-label-lg hover:opacity-90">
-            <span data-design-text-token="label-lg">close</span>
-          </button>
-        </div>
-      </div>
-    </div>
+        const formData = new FormData(event.currentTarget);
+        const name = formData.get("name") || "";
+        const email = formData.get("email") || "";
+        const brief = formData.get("brief") || "";
+        const subject = encodeURIComponent(`Portfolio contact from ${name}`);
+        const body = encodeURIComponent(
+          `Name: ${name}\nEmail: ${email}\n\nProject brief:\n${brief}`,
+        );
 
-  </div>
-  <script>
-    function sendInquiry(event) {
-      event.preventDefault();
+        window.location.href = `mailto:mattkabeth@gmail.com?subject=${subject}&body=${body}`;
+      }
 
-      const formData = new FormData(event.currentTarget);
-      const name = formData.get('name') || '';
-      const email = formData.get('email') || '';
-      const brief = formData.get('brief') || '';
-      const subject = encodeURIComponent(`Portfolio contact from ${name}`);
-      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nProject brief:\n${brief}`);
+      function toggleMobileNav(button) {
+        const nav = document.getElementById("mobile-nav");
+        const isExpanded = button.getAttribute("aria-expanded") === "true";
+        button.setAttribute("aria-expanded", String(!isExpanded));
+        nav.classList.toggle("hidden");
+      }
 
-      window.location.href = `mailto:mattkabeth@gmail.com?subject=${subject}&body=${body}`;
-    }
+      function closeMobileNav() {
+        document.getElementById("mobile-nav").classList.add("hidden");
+        document
+          .querySelector(".mobile-menu-toggle")
+          .setAttribute("aria-expanded", "false");
+        document
+          .querySelectorAll("#mobile-nav .social-links-menu")
+          .forEach((menu) => {
+            menu.classList.remove("is-open");
+            menu
+              .querySelector(".social-links-toggle")
+              .setAttribute("aria-expanded", "false");
+          });
+      }
 
-    function toggleMobileNav(button) {
-      const nav = document.getElementById('mobile-nav');
-      const isExpanded = button.getAttribute('aria-expanded') === 'true';
-      button.setAttribute('aria-expanded', String(!isExpanded));
-      nav.classList.toggle('hidden');
-    }
+      function toggleSocialLinks(button) {
+        const menu = button.closest(".social-links-menu");
+        const isExpanded = button.getAttribute("aria-expanded") === "true";
+        button.setAttribute("aria-expanded", String(!isExpanded));
+        menu.classList.toggle("is-open", !isExpanded);
+      }
 
-    function closeMobileNav() {
-      document.getElementById('mobile-nav').classList.add('hidden');
-      document.querySelector('.mobile-menu-toggle').setAttribute('aria-expanded', 'false');
-      document.querySelectorAll('#mobile-nav .social-links-menu').forEach(menu => {
-        menu.classList.remove('is-open');
-        menu.querySelector('.social-links-toggle').setAttribute('aria-expanded', 'false');
-      });
-    }
-
-    function toggleSocialLinks(button) {
-      const menu = button.closest('.social-links-menu');
-      const isExpanded = button.getAttribute('aria-expanded') === 'true';
-      button.setAttribute('aria-expanded', String(!isExpanded));
-      menu.classList.toggle('is-open', !isExpanded);
-    }
-
-    function openCaseStudy(title, desc) {
-      document.getElementById('case-title').textContent = title;
-      document.getElementById('case-desc').textContent = desc;
-      document.getElementById('case-study-modal').classList.remove('hidden');
-    }
-  </script>
-
-
-</body></html>
+      function openCaseStudy(title, desc) {
+        document.getElementById("case-title").textContent = title;
+        document.getElementById("case-desc").textContent = desc;
+        document.getElementById("case-study-modal").classList.remove("hidden");
+      }
+    </script>
+  </body>
+</html>
