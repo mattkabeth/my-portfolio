@@ -10,7 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Rubik:wght@400;500&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=a311984" />
+    <link rel="stylesheet" href="styles.css?v=1bf10a7" />
     <link
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
       rel="stylesheet"
@@ -672,7 +672,14 @@
         <div
           class="inquiry-modal-panel w-full max-w-md rounded-lg bg-dark-surface-container border border-dark-outline-variant p-gutter-xl flex flex-col gap-gutter-lg"
         >
-          <div class="flex items-center justify-between">
+          <div class="inquiry-window-titlebar">
+            <button
+              type="button"
+              class="mac-close-button"
+              aria-label="Close contact window"
+              title="Close"
+              onclick="document.getElementById(&#39;inquiry-modal&#39;).classList.add(&#39;hidden&#39;)"
+            ></button>
             <h2
               id="inquiry-title"
               class="font-headline text-headline-md text-dark-on-surface"
@@ -680,18 +687,6 @@
             >
               contact
             </h2>
-            <button
-              type="button"
-              aria-label="Close dialog"
-              onclick="document.getElementById(&#39;inquiry-modal&#39;).classList.add(&#39;hidden&#39;)"
-              class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:opacity-80"
-            >
-              <span
-                class="material-symbols-outlined text-body-lg"
-                aria-hidden="true"
-                >close</span
-              >
-            </button>
           </div>
           <form
             onsubmit="sendInquiry(event)"
