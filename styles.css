@@ -1203,7 +1203,7 @@ button.mac-close-button:not(:disabled) {
 
 @media (hover: hover) and (pointer: fine) {
   .project-card:hover .project-image {
-    transform: translateY(6px) scale(1.045);
+    transform: translateY(-6px) scale(1.045);
   }
 }
 
