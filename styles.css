@@ -231,7 +231,7 @@ a:focus-visible::after {
 }
 .project-card[data-component-variant="elevated"] {
   border: 0;
-  border-radius: 8px;
+  border-radius: 14px;
   background: transparent;
 }
 .project-card[data-component-variant="elevated"] > div {
@@ -1231,4 +1231,13 @@ button.mac-close-button:not(:disabled) {
 
 .project-card:hover {
   z-index: 5;
+}
+
+
+/* Slightly softer corners on the featured-work previews. */
+.project-card .aspect-\\[16\\/10\\] {
+  border-radius: 14px;
+}
+.project-card .project-image {
+  border-radius: 14px;
 }
