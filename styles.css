@@ -957,3 +957,50 @@ a:focus-visible {
     font-size: 14px;
   }
 }
+
+
+/* Consistent, responsive feedback for interactive buttons. */
+button:not(:disabled) {
+  transition-property: transform, box-shadow, opacity, color, background-color, border-color;
+  transition-duration: 180ms;
+  transition-timing-function: ease-out;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  button:not(:disabled):hover {
+    transform: translateY(-2px);
+  }
+
+  .hero-cta-primary:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  }
+
+  .hero-cta-secondary:hover {
+    background-color: rgba(240, 237, 229, 0.07);
+  }
+
+  .mobile-menu-toggle:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+  }
+}
+
+button:not(:disabled):active {
+  transform: translateY(0) scale(0.98);
+  box-shadow: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button:not(:disabled) {
+    transition: none;
+  }
+
+  button:not(:disabled):hover,
+  button:not(:disabled):active {
+    transform: none;
+  }
+}
