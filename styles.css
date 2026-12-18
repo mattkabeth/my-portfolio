@@ -1193,6 +1193,14 @@ button.mac-close-button:not(:disabled) {
 }
 
 
+/* Project previews retain their edge vignette while moving and scaling. */
+.project-image {
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
 /* Subtle project-preview hover: scale up and move along positive Y. */
 .project-image {
   transform: translateY(0) scale(1);
@@ -1203,7 +1211,7 @@ button.mac-close-button:not(:disabled) {
 
 @media (hover: hover) and (pointer: fine) {
   .project-card:hover .project-image {
-    transform: translateY(-6px) scale(1.045);
+    transform: translateY(-15px) scale(1.045);
   }
 }
 
