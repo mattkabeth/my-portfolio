@@ -1193,7 +1193,7 @@ button.mac-close-button:not(:disabled) {
 }
 
 
-/* Project previews retain their edge vignette while moving and scaling. */
+/* Project previews retain their edge vignette while moving upward. */
 .project-image {
   -webkit-mask-size: 100% 100%;
   mask-size: 100% 100%;
@@ -1201,9 +1201,9 @@ button.mac-close-button:not(:disabled) {
   mask-repeat: no-repeat;
 }
 
-/* Subtle project-preview hover: scale up and move along positive Y. */
+/* Subtle project-preview hover: upward movement only. */
 .project-image {
-  transform: translateY(0) scale(1);
+  transform: translateY(0);
   transform-origin: center;
   transition: transform 360ms cubic-bezier(0.2, 0.7, 0.2, 1);
   will-change: transform;
@@ -1211,7 +1211,7 @@ button.mac-close-button:not(:disabled) {
 
 @media (hover: hover) and (pointer: fine) {
   .project-card:hover .project-image {
-    transform: translateY(-15px) scale(1.045);
+    transform: translateY(-8px);
   }
 }
 
