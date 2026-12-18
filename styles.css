@@ -1092,3 +1092,64 @@ a.hero-cta-primary[href="#work"]:active {
     animation: none;
   }
 }
+
+
+/* macOS traffic-light close control for the contact window. */
+.inquiry-window-titlebar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 24px;
+  margin-bottom: 2px;
+}
+
+.mac-close-button {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 13px;
+  height: 13px;
+  padding: 0;
+  border: 1px solid #d84a43;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ff655d 0%, #f0443c 100%);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.28), 0 0 0 1px rgba(0,0,0,.16);
+  transform: translateY(-50%);
+  cursor: pointer;
+  transition: filter 160ms ease, box-shadow 160ms ease;
+}
+
+.mac-close-button::after {
+  content: "×";
+  position: absolute;
+  inset: -2px 0 0;
+  display: grid;
+  place-items: center;
+  color: #681b17;
+  font: 600 11px/1 Arial, sans-serif;
+  opacity: 0;
+  transition: opacity 140ms ease;
+}
+
+.mac-close-button:hover {
+  filter: brightness(1.08);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.35), 0 0 0 2px rgba(240,68,60,.16);
+}
+
+.mac-close-button:hover::after,
+.mac-close-button:focus-visible::after {
+  opacity: 1;
+}
+
+.mac-close-button:focus-visible {
+  outline: 2px solid var(--hero-cta-ivory);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mac-close-button,
+  .mac-close-button::after {
+    transition: none;
+  }
+}
