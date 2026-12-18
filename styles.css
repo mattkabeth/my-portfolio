@@ -1181,3 +1181,13 @@ button.mac-close-button:not(:disabled):active {
     transition: none !important;
   }
 }
+
+
+/* Final close-dot placement and finish: flat red, no specular highlight. */
+button.mac-close-button:not(:disabled) {
+  top: -8px !important;
+  left: -8px !important;
+  background: #f0443c !important;
+  background-image: none !important;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.22) !important;
+}
