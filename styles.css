@@ -1106,8 +1106,8 @@ a.hero-cta-primary[href="#work"]:active {
 
 .mac-close-button {
   position: absolute;
+  top: 0;
   left: 0;
-  top: 50%;
   width: 13px;
   height: 13px;
   padding: 0;
@@ -1115,31 +1115,16 @@ a.hero-cta-primary[href="#work"]:active {
   border-radius: 50%;
   background: linear-gradient(180deg, #ff655d 0%, #f0443c 100%);
   box-shadow: inset 0 1px 1px rgba(255,255,255,.28), 0 0 0 1px rgba(0,0,0,.16);
-  transform: translateY(-50%);
   cursor: pointer;
-  transition: filter 160ms ease, box-shadow 160ms ease;
-}
-
-.mac-close-button::after {
-  content: "×";
-  position: absolute;
-  inset: -2px 0 0;
-  display: grid;
-  place-items: center;
-  color: #681b17;
-  font: 600 11px/1 Arial, sans-serif;
-  opacity: 0;
-  transition: opacity 140ms ease;
+  transition: background-color 140ms ease, filter 140ms ease;
 }
 
 .mac-close-button:hover {
-  filter: brightness(1.08);
-  box-shadow: inset 0 1px 1px rgba(255,255,255,.35), 0 0 0 2px rgba(240,68,60,.16);
+  filter: brightness(0.88);
 }
 
-.mac-close-button:hover::after,
-.mac-close-button:focus-visible::after {
-  opacity: 1;
+.mac-close-button:active {
+  filter: brightness(0.78);
 }
 
 .mac-close-button:focus-visible {
@@ -1148,8 +1133,7 @@ a.hero-cta-primary[href="#work"]:active {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .mac-close-button,
-  .mac-close-button::after {
+  .mac-close-button {
     transition: none;
   }
 }
