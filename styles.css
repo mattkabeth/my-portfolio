@@ -1191,3 +1191,25 @@ button.mac-close-button:not(:disabled) {
   background-image: none !important;
   box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.22) !important;
 }
+
+
+/* Subtle project-preview hover: scale up and move along positive Y. */
+.project-image {
+  transform: translateY(0) scale(1);
+  transform-origin: center;
+  transition: transform 360ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  will-change: transform;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .project-card:hover .project-image {
+    transform: translateY(6px) scale(1.045);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-image {
+    transition: none;
+    will-change: auto;
+  }
+}
