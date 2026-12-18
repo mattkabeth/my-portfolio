@@ -1006,34 +1006,46 @@ button:disabled {
 }
 
 
-/* Make the primary hero anchor visibly lift on hover. */
+/* Hero CTA motion: use individual translate/scale properties so utility
+   transforms elsewhere cannot cancel the hover and press feedback. */
 .hero-cta {
   position: relative;
+  translate: 0 0;
+  scale: 1;
   transition:
-    transform 220ms ease,
+    translate 180ms ease-out,
+    scale 120ms ease-out,
     background-color 200ms ease,
     border-color 200ms ease,
     color 200ms ease,
-    box-shadow 220ms ease;
+    box-shadow 180ms ease-out;
 }
 
-/* View Work is an anchor, so target it explicitly rather than relying on button rules. */
 a.hero-cta-primary[href="#work"]:hover,
 a.hero-cta-primary[href="#work"]:focus-visible {
-  transform: translate3d(0, -4px, 0) !important;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+  translate: 0 -5px !important;
+  scale: 1.015;
+  box-shadow: 0 9px 24px rgba(0, 0, 0, 0.3);
 }
 
 a.hero-cta-primary[href="#work"]:active {
-  transform: translate3d(0, -1px, 0) scale(0.98) !important;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  translate: 0 -1px !important;
+  scale: 0.96 !important;
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.22);
 }
 
 .hero-cta-secondary:hover,
 .hero-cta-secondary:focus-visible {
-  transform: translate3d(0, -2px, 0);
+  translate: 0 -3px;
 }
 
-.hero-cta:active {
-  transform: translateY(0) scale(0.98);
+.hero-cta-secondary:active {
+  translate: 0 0;
+  scale: 0.97;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-cta {
+    transition: none;
+  }
 }
