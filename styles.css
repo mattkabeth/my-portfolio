@@ -1221,3 +1221,14 @@ button.mac-close-button:not(:disabled) {
     will-change: auto;
   }
 }
+
+
+/* Lift hovered project previews above nearby section content. */
+.project-card {
+  position: relative;
+  z-index: 0;
+}
+
+.project-card:hover {
+  z-index: 5;
+}
