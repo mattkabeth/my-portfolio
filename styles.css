@@ -968,7 +968,7 @@ button:not(:disabled) {
 
 @media (hover: hover) and (pointer: fine) {
   button:not(:disabled):hover {
-    transform: translateY(-2px);
+    transform: translateY(-1px);
   }
 
   .hero-cta-primary:hover {
@@ -985,7 +985,7 @@ button:not(:disabled) {
 }
 
 button:not(:disabled):active {
-  transform: translateY(0) scale(0.98);
+  transform: translateY(0) scale(0.99);
   box-shadow: none;
 }
 
@@ -1023,29 +1023,72 @@ button:disabled {
 
 a.hero-cta-primary[href="#work"]:hover,
 a.hero-cta-primary[href="#work"]:focus-visible {
-  translate: 0 -5px !important;
-  scale: 1.015;
+  translate: 0 -3px !important;
+  scale: 1.008;
   box-shadow: 0 9px 24px rgba(0, 0, 0, 0.3);
 }
 
 a.hero-cta-primary[href="#work"]:active {
   translate: 0 -1px !important;
-  scale: 0.96 !important;
+  scale: 0.985 !important;
   box-shadow: 0 2px 7px rgba(0, 0, 0, 0.22);
 }
 
 .hero-cta-secondary:hover,
 .hero-cta-secondary:focus-visible {
-  translate: 0 -3px;
+  translate: 0 -2px;
+  scale: 1.005;
 }
 
 .hero-cta-secondary:active {
   translate: 0 0;
-  scale: 0.97;
+  scale: 0.99;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .hero-cta {
     transition: none;
+  }
+}
+
+
+/* macOS-inspired contact window entrance: soft fade, scale and spring settle. */
+#inquiry-modal:not(.hidden) {
+  animation: contact-backdrop-in 260ms ease-out both;
+}
+
+.inquiry-modal-panel {
+  transform-origin: 50% 42%;
+  animation: contact-window-in 480ms cubic-bezier(0.2, 0.85, 0.25, 1.12) both;
+  will-change: transform, opacity, filter;
+}
+
+@keyframes contact-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes contact-window-in {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.88);
+    filter: blur(7px);
+  }
+  68% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.012);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #inquiry-modal:not(.hidden),
+  .inquiry-modal-panel {
+    animation: none;
   }
 }
