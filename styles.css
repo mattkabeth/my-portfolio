@@ -1137,3 +1137,47 @@ a.hero-cta-primary[href="#work"]:active {
     transition: none;
   }
 }
+
+
+/* Keep the contact close control fixed in place; only darken on hover. */
+button.mac-close-button:not(:disabled) {
+  top: 4px;
+  left: 4px;
+  right: auto;
+  bottom: auto;
+  transform: none !important;
+  translate: none !important;
+  scale: 1 !important;
+  font-size: 0;
+  line-height: 0;
+  color: transparent;
+  text-indent: -9999px;
+  overflow: hidden;
+  transition: filter 140ms ease !important;
+}
+
+button.mac-close-button:not(:disabled)::before,
+button.mac-close-button:not(:disabled)::after {
+  content: none !important;
+  display: none !important;
+}
+
+button.mac-close-button:not(:disabled):hover {
+  transform: none !important;
+  translate: none !important;
+  scale: 1 !important;
+  filter: brightness(0.82) !important;
+}
+
+button.mac-close-button:not(:disabled):active {
+  transform: none !important;
+  translate: none !important;
+  scale: 1 !important;
+  filter: brightness(0.72) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button.mac-close-button:not(:disabled) {
+    transition: none !important;
+  }
+}
