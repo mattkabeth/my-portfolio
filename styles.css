@@ -1006,21 +1006,32 @@ button:disabled {
 }
 
 
-/* Keep the hero CTA lift on the primary action, including its anchor link. */
+/* Make the primary hero anchor visibly lift on hover. */
 .hero-cta {
+  position: relative;
   transition:
-    transform 180ms ease-out,
+    transform 220ms ease,
     background-color 200ms ease,
     border-color 200ms ease,
     color 200ms ease,
-    box-shadow 180ms ease-out;
+    box-shadow 220ms ease;
 }
 
-@media (hover: hover) and (pointer: fine) {
-  .hero-cta-primary:hover,
-  .hero-cta-secondary:hover {
-    transform: translateY(-2px);
-  }
+/* View Work is an anchor, so target it explicitly rather than relying on button rules. */
+a.hero-cta-primary[href="#work"]:hover,
+a.hero-cta-primary[href="#work"]:focus-visible {
+  transform: translate3d(0, -4px, 0) !important;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+}
+
+a.hero-cta-primary[href="#work"]:active {
+  transform: translate3d(0, -1px, 0) scale(0.98) !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero-cta-secondary:hover,
+.hero-cta-secondary:focus-visible {
+  transform: translate3d(0, -2px, 0);
 }
 
 .hero-cta:active {
