@@ -1717,3 +1717,13 @@ html[data-theme="light"] .mobile-menu-toggle:hover {
     transition: none !important;
   }
 }
+
+/* Preserve the switch track's absolute inset despite shared button content rules. */
+.theme-toggle .theme-toggle-track {
+  position: absolute !important;
+  inset: 4px !important;
+}
+.theme-toggle .theme-icon {
+  position: relative !important;
+  z-index: 2 !important;
+}
