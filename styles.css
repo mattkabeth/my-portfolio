@@ -136,15 +136,17 @@ a:focus-visible::after {
 }
 .hero-cta-secondary {
   border-color: var(--hero-cta-border);
-  background-color: transparent;
+  background-color: var(--surface-container);
   color: var(--hero-cta-ivory);
+  box-shadow: none;
 }
 .hero-cta-secondary:hover {
   border-color: #8a857d;
 }
 .hero-cta-secondary:active {
   border-color: #a7a198;
-  background-color: rgba(240, 237, 229, 0.05);
+  background-color: var(--surface-high);
+  box-shadow: none;
 }
 .hero-cta:focus-visible {
   outline: 2px solid var(--hero-cta-ivory);
@@ -976,7 +978,8 @@ button:not(:disabled) {
   }
 
   .hero-cta-secondary:hover {
-    background-color: rgba(240, 237, 229, 0.07);
+    background-color: var(--surface-high);
+    box-shadow: none;
   }
 
   .mobile-menu-toggle:hover {
@@ -1038,6 +1041,7 @@ a.hero-cta-primary[href="#work"]:active {
 .hero-cta-secondary:focus-visible {
   translate: 0 -2px;
   scale: 1.005;
+  box-shadow: none;
 }
 
 .hero-cta-secondary:active {
