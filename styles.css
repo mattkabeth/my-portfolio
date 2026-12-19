@@ -1486,3 +1486,8 @@ button.mac-close-button:not(:disabled) {
     background-color: rgba(38, 37, 33, .96);
   }
 }
+
+/* Allow the ambient body gradients to remain visible through the app shell. */
+.bg-dark-surface {
+  background-color: transparent;
+}
