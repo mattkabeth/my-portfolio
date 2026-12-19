@@ -1332,11 +1332,7 @@ html[data-theme="light"] {
 }
 
 html[data-theme="light"] body {
-  background:
-    radial-gradient(ellipse at 78% 9%, rgba(169, 177, 157, .28), transparent 34rem),
-    radial-gradient(ellipse at 8% 42%, rgba(190, 197, 181, .25), transparent 36rem),
-    radial-gradient(ellipse at 82% 78%, rgba(213, 198, 174, .22), transparent 34rem),
-    #f2f1ed;
+  background: #f2f1ed;
   color: var(--on-surface);
 }
 
@@ -1354,12 +1350,13 @@ html[data-theme="light"] .bg-dark-primary {
 }
 
 html[data-theme="light"] .bg-gradient-to-r {
-  --gradient-via: rgba(242, 241, 237, .84);
-  --gradient-to: rgba(242, 241, 237, .10);
+  --gradient-via: #f2f1ed;
+  --gradient-to: #f2f1ed;
 }
 
 html[data-theme="light"] .bg-gradient-to-t {
   --gradient-from: #f2f1ed;
+  --gradient-to: #f2f1ed;
 }
 
 html[data-theme="light"] .hero-atmosphere {
@@ -1395,7 +1392,7 @@ html[data-theme="light"] .inquiry-modal-panel {
 
 html[data-theme="light"] #inquiry-modal,
 html[data-theme="light"] #case-study-modal {
-  background-color: rgba(38, 39, 34, .28);
+  background-color: rgba(38, 39, 34, .72);
 }
 
 html[data-theme="light"] input,
